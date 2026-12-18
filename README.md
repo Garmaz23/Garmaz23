@@ -29,11 +29,11 @@
 <!--START_SECTION:kev-->
 | CVE | Affected | Weakness | Added |
 |---|---|---|---|
-| [CVE-2026-86934](https://nvd.nist.gov/vuln/detail/CVE-2026-86934) | Claris FileMaker Server | Authorization Bypass Through User-Controlled Key | Dec&nbsp;16,&nbsp;2026 |
-| [CVE-2026-58073](https://nvd.nist.gov/vuln/detail/CVE-2026-58073) | Veeam Service Provider Console | Authentication Bypass Using an Alternate Path or Channel | Dec&nbsp;16,&nbsp;2026 |
-| [CVE-2026-58072](https://nvd.nist.gov/vuln/detail/CVE-2026-58072) | Veeam Service Provider Console | Path Traversal | Dec&nbsp;16,&nbsp;2026 |
+| [CVE-2026-154269](https://nvd.nist.gov/vuln/detail/CVE-2026-154269) | Drupal Core | Missing Authorization | Dec&nbsp;17,&nbsp;2026 |
+| [CVE-2026-151754](https://nvd.nist.gov/vuln/detail/CVE-2026-151754) | Barracuda Networks Email Security Gateway (ESG) | Barracuda Email Security Gateway OS Command Injection | Dec&nbsp;17,&nbsp;2026 |
+| [CVE-2026-133146](https://nvd.nist.gov/vuln/detail/CVE-2026-133146) | Ping Identity PingAM | Incomplete List of Disallowed Inputs | Dec&nbsp;17,&nbsp;2026 |
 
-<sub>Newest of 1,850 entries in the [CISA KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog), last updated by CISA on Dec&nbsp;16,&nbsp;2026. CISA adds entries a few times a week; this section is checked every day.</sub>
+<sub>Newest of 1,853 entries in the [CISA KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog), last updated by CISA on Dec&nbsp;17,&nbsp;2026. CISA adds entries a few times a week; this section is checked every day.</sub>
 <!--END_SECTION:kev-->
 
 ### Tools I work with
