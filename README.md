@@ -29,11 +29,11 @@
 <!--START_SECTION:kev-->
 | CVE | Affected | Weakness | Added |
 |---|---|---|---|
+| [CVE-2026-160777](https://nvd.nist.gov/vuln/detail/CVE-2026-160777) | Halo Service Solutions HaloPSA | Authentication Bypass Using an Alternate Path or Channel | Dec&nbsp;31,&nbsp;2026 |
 | [CVE-2026-94182](https://nvd.nist.gov/vuln/detail/CVE-2026-94182) | PaperCut PaperCut NG/MF | Weak Authentication | Dec&nbsp;30,&nbsp;2026 |
 | [CVE-2026-160619](https://nvd.nist.gov/vuln/detail/CVE-2026-160619) | PaperCut MF | Deserialization of Untrusted Data | Dec&nbsp;30,&nbsp;2026 |
-| [CVE-2026-160618](https://nvd.nist.gov/vuln/detail/CVE-2026-160618) | PaperCut NG/MF | MF External Control of File Name or Path | Dec&nbsp;30,&nbsp;2026 |
 
-<sub>Newest of 1,882 entries in the [CISA KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog), last updated by CISA on Dec&nbsp;30,&nbsp;2026. CISA adds entries a few times a week; this section is checked every day.</sub>
+<sub>Newest of 1,883 entries in the [CISA KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog), last updated by CISA on Dec&nbsp;31,&nbsp;2026. CISA adds entries a few times a week; this section is checked every day.</sub>
 <!--END_SECTION:kev-->
 
 ### Tools I work with
